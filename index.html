@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f3ee"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src blob:; media-src blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Galerie privée</title><link rel="stylesheet" href="style-8470d2b47b2f48d3.css"><link rel="stylesheet" href="lock-93b7e1f68ed8bb6e.css"><script src="vault-5ed7db1031b7807b.js" data-app="app-b5d55429de0f42cb.js" data-revision="d88e5e59e019eba47775209dc444bde949a6284c1ee7969ad1f96b7cabe7d532" defer></script></head><body>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f3ee"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src blob:; media-src blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Galerie privée</title><link rel="stylesheet" href="style-b783aeb4c5a9bccf.css"><link rel="stylesheet" href="lock-93b7e1f68ed8bb6e.css"><script src="vault-5ed7db1031b7807b.js" data-app="app-66be8c46a6287c29.js" data-revision="d88e5e59e019eba47775209dc444bde949a6284c1ee7969ad1f96b7cabe7d532" defer></script></head><body>
 <main id="vault-gate" class="vault-gate"><div class="vault-card"><p class="vault-kicker">Nos souvenirs</p><h1>Quand nous<br>étions petits</h1><p>Entre ton code pour ouvrir la galerie.</p><form id="vault-form"><label for="vault-code">Code d’accès</label><input id="vault-code" type="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="256" required aria-describedby="vault-status"><button id="vault-submit" type="submit">Retrouver mes souvenirs</button></form><p id="vault-status" role="status" aria-live="polite"></p><p class="vault-small">Les souvenirs sont déchiffrés dans ce navigateur.<br>Le code n’est pas enregistré.</p><noscript>JavaScript doit être activé pour ouvrir cette galerie.</noscript></div></main>
 <div id="vault-gallery" hidden><main class="memory-app">
     <header class="topbar">
@@ -13,6 +13,8 @@
       <div class="year-heading">
         <p class="eyebrow">Année</p>
         <h1 class="year-window"><span id="memory-year">—</span></h1>
+        <div id="memory-years" class="year-slider" role="group" aria-label="Choisir une année" aria-describedby="year-navigation-help"></div>
+        <p id="year-navigation-help" class="sr-only">Fais glisser les années ou touche une année pour ouvrir son premier souvenir. Au clavier, utilise les flèches gauche et droite.</p>
       </div>
 
       <div id="memory-carousel" class="carousel" role="region" aria-roledescription="carrousel" aria-label="Souvenirs de famille" aria-describedby="navigation-help" tabindex="0"></div>
