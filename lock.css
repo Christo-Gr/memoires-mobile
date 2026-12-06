@@ -1,0 +1,14 @@
+[hidden]{display:none!important}
+.vault-gate{min-height:100svh;display:grid;place-items:center;padding:28px;background:#f5f3ee;color:#252a29}
+.vault-card{width:min(100%,370px);text-align:center}
+.vault-kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#82857e}
+.vault-card h1{font-family:Georgia,serif;font-weight:400;font-size:48px;line-height:1.08;letter-spacing:-2px;margin:20px 0}
+.vault-card p{font-size:14px;line-height:1.6;color:#737a70}
+#vault-form{text-align:left;margin-top:32px}
+#vault-form label{display:block;font-size:12px;margin-bottom:10px;color:#687063}
+#vault-code{width:100%;font:16px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;padding:16px;border:1px solid #d9ded4;background:#fff;border-radius:13px;color:#252a29}
+#vault-code:focus{outline:2px solid #5c7060;outline-offset:3px}
+#vault-submit{width:100%;padding:16px;margin-top:12px;border:0;border-radius:13px;background:#5c7060;color:#fff;font-size:14px;cursor:pointer;min-height:50px}
+#vault-submit:disabled{opacity:.6;cursor:wait}
+#vault-status{min-height:44px;font-size:12px}
+.vault-card .vault-small{font-size:11px;color:#92998e}

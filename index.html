@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f3ee"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Galerie privée</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="lock.css"><script src="vault.js" defer></script></head><body>
+<main id="vault-gate" class="vault-gate"><div class="vault-card"><p class="vault-kicker">Nos souvenirs</p><h1>Une histoire,<br>à parcourir.</h1><p>Entre ton code pour ouvrir la galerie.</p><form id="vault-form"><label for="vault-code">Code d’accès</label><input id="vault-code" type="password" autocomplete="off" autocapitalize="none" spellcheck="false" minlength="43" maxlength="80" required aria-describedby="vault-status"><button id="vault-submit" type="submit">Retrouver mes souvenirs</button></form><p id="vault-status" role="status" aria-live="polite"></p><p class="vault-small">Les photos sont déchiffrées dans ce navigateur.<br>Le code n’est pas enregistré.</p><noscript>JavaScript doit être activé pour ouvrir cette galerie.</noscript></div></main>
+<div id="vault-gallery" hidden><main class="memory-app">
+    <header class="topbar">
+      <span class="wordmark">Nos souvenirs</span>
+      <button class="lock-button" data-lock type="button" aria-label="Verrouiller la galerie" title="Verrouiller">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v3"/></svg>
+      </button>
+    </header>
+
+    <section class="journey" aria-label="Parcourir les souvenirs">
+      <div class="year-heading">
+        <p class="eyebrow">Année</p>
+        <h1 class="year-window"><span id="memory-year">—</span></h1>
+      </div>
+
+      <div id="memory-carousel" class="carousel" role="region" aria-roledescription="carrousel" aria-label="Photos de famille" aria-describedby="navigation-help" tabindex="0"></div>
+
+      <footer class="memory-footer">
+        <div id="memory-progress" class="progress" aria-hidden="true"></div>
+        <p class="position"><span id="memory-position">01</span><span class="divider">/</span><span id="memory-total">03</span></p>
+        <p id="memory-caption" class="caption"></p>
+        <p class="gesture-hint"><span aria-hidden="true">↔</span> Fais glisser tes souvenirs</p>
+      </footer>
+      <p id="navigation-help" class="sr-only">Balaye à gauche ou à droite. Au clavier, utilise les flèches gauche et droite. L’année suit la photo affichée.</p>
+      <p id="memory-announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+    </section>
+  </main></div></body></html>
