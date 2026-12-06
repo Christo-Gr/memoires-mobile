@@ -1,1 +1,1 @@
-{"version":1,"file":"vault-4b34698dbd3942348b812f1795bbd8af.bin","aad":"mobile-demo:v1"}
+{"version":2,"kdf":{"name":"PBKDF2","hash":"SHA-256","iterations":600000,"salt":"ibjMJpbDNDqyH0nunhiWIg"},"boot":{"file":"vault-9a3a4e8e12c44c8aa0b5a8f18745aa9a.bin","aad":"family-gallery:v2:vault-9a3a4e8e12c44c8aa0b5a8f18745aa9a.bin","bytes":199510,"sha256":"8c741ee407806ff225252ac4f86917ba6e6c50677a05a468f1b337969dcdd131"}}
